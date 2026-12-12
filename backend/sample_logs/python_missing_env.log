@@ -1,0 +1,80 @@
+2026-10-12 11:02:10,002 INFO [billing-api] uvicorn.server: Started server process [412] deployment=v3.8.1
+2026-10-12 11:02:10,115 INFO [billing-api] app.startup: Application startup complete; listening on 0.0.0.0:8000
+2026-10-12 11:02:12,410 INFO [billing-api] app.routes: GET /health status=200 duration=3ms request_id=req-2100a
+2026-10-12 11:02:13,801 INFO [billing-api] app.routes: GET /api/v1/plans status=200 duration=11ms request_id=req-2100b
+2026-10-12 11:02:15,102 WARN [billing-api] app.config: Environment variable PAYMENT_WEBHOOK_SECRET is not defined in container environment
+2026-10-12 11:02:18,330 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2101b
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:18,332 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2101b
+2026-10-12 11:02:21,405 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2102c
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:21,407 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2102c
+2026-10-12 11:02:24,918 INFO [billing-api] app.routes: GET /health status=200 duration=2ms request_id=req-2103d
+2026-10-12 11:02:27,112 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2104e
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:27,115 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2104e
+2026-10-12 11:02:31,620 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2105f
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:31,622 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2105f
+2026-10-12 11:02:36,044 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2106g
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:36,046 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2106g
+2026-10-12 11:02:41,510 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2107h
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:41,512 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2107h
+2026-10-12 11:02:47,201 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2108i
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:47,203 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2108i
+2026-10-12 11:02:50,114 INFO [billing-api] app.routes: GET /health status=200 duration=2ms request_id=req-2109j
+2026-10-12 11:02:51,402 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2110k
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:51,404 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2110k
+2026-10-12 11:02:52,882 ERROR [billing-api] app.webhooks: Unhandled exception processing POST /api/v1/webhooks/payment request_id=req-2111l
+Traceback (most recent call last):
+  File "/app/billing/routes/webhooks.py", line 54, in handle_payment_webhook
+    secret = get_webhook_secret()
+  File "/app/billing/core/config.py", line 28, in get_webhook_secret
+    return os.environ["PAYMENT_WEBHOOK_SECRET"]
+KeyError: 'PAYMENT_WEBHOOK_SECRET'
+2026-10-12 11:02:52,885 ERROR [billing-api] uvicorn.access: POST /api/v1/webhooks/payment status=500 request_id=req-2111l
+2026-10-12 11:02:53,815 CRITICAL [billing-api] app.webhooks: Missing required environment variable PAYMENT_WEBHOOK_SECRET causing 100% webhook failure rate after deployment v3.8.1

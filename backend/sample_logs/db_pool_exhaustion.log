@@ -1,0 +1,61 @@
+2026-10-12 10:12:01,104 INFO [checkout-api] checkout.server: Service checkout-api v2.14.0 healthy; pool_size=20 max_overflow=10
+2026-10-12 10:12:04,221 INFO [checkout-api] checkout.routes: POST /api/v1/checkout completed in 48ms status=200 request_id=req-8801a
+2026-10-12 10:12:08,512 INFO [checkout-api] checkout.routes: POST /api/v1/checkout completed in 52ms status=200 request_id=req-8801b
+2026-10-12 10:12:15,890 WARN [checkout-api] db.pool: Slow query detected on orders_table duration=1840ms request_id=req-8802c
+2026-10-12 10:12:22,110 WARN [checkout-api] db.pool: Slow query detected on orders_table duration=2410ms request_id=req-8803d
+2026-10-12 10:12:30,004 WARN [checkout-api] db.pool: Connection pool utilization high (17/20 active, 4 overflow in use)
+2026-10-12 10:12:38,442 WARN [checkout-api] db.pool: Connection pool utilization high (20/20 active, 8 overflow in use)
+2026-10-12 10:12:44,109 WARN [checkout-api] db.pool: Connection checkout wait time exceeded 1500ms; active=20 overflow=10
+2026-10-12 10:12:51,318 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5002ms host=10.0.4.12:5432 request_id=req-8804e
+2026-10-12 10:12:51,320 WARN [checkout-api] db.retry: Retrying database connection checkout attempt 1/3 for request_id=req-8804e
+2026-10-12 10:12:56,325 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5004ms host=10.0.4.12:5432 request_id=req-8804e
+2026-10-12 10:12:56,326 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8804e
+2026-10-12 10:12:56,330 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8804e
+2026-10-12 10:12:58,101 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5001ms host=10.0.4.12:5432 request_id=req-8805f
+2026-10-12 10:12:58,105 WARN [checkout-api] db.retry: Retrying database connection checkout attempt 1/3 for request_id=req-8805f
+2026-10-12 10:13:03,110 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8805f
+2026-10-12 10:13:03,114 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8805f
+2026-10-12 10:13:04,500 ERROR [postgres/orders_db] 2026-10-12 10:13:04.500 UTC [4812] app_user@orders_db FATAL: remaining connection slots are reserved for non-replication superuser connections
+2026-10-12 10:13:05,212 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5003ms host=10.0.4.12:5432 request_id=req-8806g
+2026-10-12 10:13:05,214 WARN [checkout-api] db.retry: Retrying database connection checkout attempt 1/3 for request_id=req-8806g
+2026-10-12 10:13:10,218 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5004ms host=10.0.4.12:5432 request_id=req-8806g
+2026-10-12 10:13:10,220 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8806g
+2026-10-12 10:13:10,225 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8806g
+2026-10-12 10:13:12,004 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5001ms host=10.0.4.12:5432 request_id=req-8807h
+2026-10-12 10:13:12,008 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8807h
+2026-10-12 10:13:12,012 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8807h
+2026-10-12 10:13:15,440 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5005ms host=10.0.4.12:5432 request_id=req-8808i
+2026-10-12 10:13:15,445 WARN [checkout-api] db.retry: Retrying database connection checkout attempt 1/3 for request_id=req-8808i
+2026-10-12 10:13:20,450 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8808i
+2026-10-12 10:13:20,455 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8808i
+2026-10-12 10:13:22,110 ERROR [postgres/orders_db] 2026-10-12 10:13:22.110 UTC [4819] app_user@orders_db FATAL: remaining connection slots are reserved for non-replication superuser connections
+2026-10-12 10:13:25,301 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5002ms host=10.0.4.12:5432 request_id=req-8809j
+2026-10-12 10:13:25,304 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8809j
+2026-10-12 10:13:25,309 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8809j
+2026-10-12 10:13:29,881 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5003ms host=10.0.4.12:5432 request_id=req-8810k
+2026-10-12 10:13:29,883 WARN [checkout-api] db.retry: Retrying database connection checkout attempt 1/3 for request_id=req-8810k
+2026-10-12 10:13:34,889 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8810k
+2026-10-12 10:13:34,893 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8810k
+2026-10-12 10:13:38,104 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5001ms host=10.0.4.12:5432 request_id=req-8811l
+2026-10-12 10:13:38,108 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8811l
+2026-10-12 10:13:38,112 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8811l
+2026-10-12 10:13:42,715 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5006ms host=10.0.4.12:5432 request_id=req-8812m
+2026-10-12 10:13:42,720 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8812m
+2026-10-12 10:13:42,725 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8812m
+2026-10-12 10:13:45,010 ERROR [postgres/orders_db] 2026-10-12 10:13:45.010 UTC [4825] app_user@orders_db FATAL: remaining connection slots are reserved for non-replication superuser connections
+2026-10-12 10:13:48,912 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5002ms host=10.0.4.12:5432 request_id=req-8813n
+2026-10-12 10:13:48,916 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8813n
+2026-10-12 10:13:48,920 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8813n
+2026-10-12 10:13:52,300 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5001ms host=10.0.4.12:5432 request_id=req-8814o
+2026-10-12 10:13:52,305 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8814o
+2026-10-12 10:13:52,309 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8814o
+2026-10-12 10:13:55,700 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5004ms host=10.0.4.12:5432 request_id=req-8815p
+2026-10-12 10:13:55,705 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8815p
+2026-10-12 10:13:55,710 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8815p
+2026-10-12 10:14:01,112 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5002ms host=10.0.4.12:5432 request_id=req-8816q
+2026-10-12 10:14:01,115 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8816q
+2026-10-12 10:14:01,120 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8816q
+2026-10-12 10:14:05,882 ERROR [checkout-api] db.pool: Database connection timeout waiting for connection from pool after 5003ms host=10.0.4.12:5432 request_id=req-8817r
+2026-10-12 10:14:05,886 ERROR [checkout-api] sqlalchemy.pool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 5.00s request_id=req-8817r
+2026-10-12 10:14:05,891 ERROR [checkout-api] checkout.routes: POST /api/v1/checkout failed status=500 error=ConnectionPoolExhausted request_id=req-8817r
+2026-10-12 10:14:10,410 CRITICAL [checkout-api] healthcheck: Readiness probe failing — database pool checkout latency >5000ms (0 idle connections remaining)
